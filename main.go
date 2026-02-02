@@ -14,7 +14,7 @@ type Order struct {
 }
 
 // TODO: After implementing ProcessOrders, try adjusting NumBaristas!
-const NumBaristas = 9
+const NumBaristas = 1
 
 func ProcessOrders(orders []Order) {
 	for _, order := range orders {
